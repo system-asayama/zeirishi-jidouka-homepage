@@ -1,3 +1,12 @@
-flask==3.0.0
-gunicorn==21.2.0
-psycopg2-binary==2.9.9
+fastapi>=0.110
+uvicorn>=0.29
+sqlalchemy>=2.0
+email-validator>=2.0
+# 管理者ログイン（セッション Cookie の署名・ログインフォームの受け取り）
+itsdangerous>=2.1
+python-multipart>=0.0.9
+# ブログ本文の Markdown 表示（生の HTML は無効化して安全に表示）
+markdown-it-py>=3.0
+# キジロボから届いた HTML 記事を安全な形にする
+nh3>=0.2.14
+psycopg[binary]>=3.1
